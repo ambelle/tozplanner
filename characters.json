@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-17T17:36:52.067Z",
+  "updatedAt": "2026-12-17T21:34:38.040Z",
   "characters": [
     {
       "owner": "Belle",
-      "name": "Thocky",
+      "name": "Added support to move, attack, jump, prone, fly (using Soaring skill), sit (on the bench) and climb the street lamp in Dream Simulator",
+      "job": "Added support to sit on chairs in Dream Simulator",
       "level": null,
-      "job": "",
-      "error": "Thocky: HTTP 502"
+      "source": "https://dreamms.gg/index.php?stats=Thocky"
     },
     {
       "owner": "Belle",
@@ -660,11 +660,5 @@
       "source": "https://dreamms.gg/index.php?stats=Ayara"
     }
   ],
-  "failures": [
-    {
-      "owner": "Belle",
-      "name": "Thocky",
-      "error": "Thocky: HTTP 502"
-    }
-  ]
+  "failures": []
 }
